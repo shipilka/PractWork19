@@ -1,0 +1,25 @@
+﻿<Window x:Class="PractWork19.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PractWork19"
+        mc:Ignorable="d"
+        Title="Вход" Height="180" Width="340" WindowStartupLocation="CenterOwner">
+    <Grid Margin="10">
+        <StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,6">
+                <Label Width="70">Логин:</Label>
+                <TextBox Name="TxtLogin" Width="220"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+                <Label Width="70">Пароль:</Label>
+                <PasswordBox Name="PwdBox" Width="220"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" >
+                <Button Name="BtnLogin" Width="100" Click="BtnLogin_Click">Войти</Button>
+                <Button Name="BtnCancel" Width="100" Margin="8,0,0,0" Click="BtnCancel_Click">Отмена</Button>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

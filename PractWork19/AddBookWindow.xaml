@@ -1,0 +1,54 @@
+﻿<Window x:Class="PractWork19.AddBookWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PractWork19"
+        mc:Ignorable="d"
+        Title="Добавить книгу" Height="380" Width="420">
+    <Grid Margin="10">
+        <StackPanel>
+            <TextBlock Text="Добавление книги (book_id автоинкремент)" FontWeight="Bold" Margin="0,0,0,8"/>
+            <StackPanel Orientation="Horizontal" Margin="0,4">
+                <TextBlock Text="Название:" Width="130" VerticalAlignment="Center"/>
+                <TextBox x:Name="TxtTitle" Width="240"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,4">
+                <TextBlock Text="Жанр:" Width="130" VerticalAlignment="Center"/>
+                <ComboBox x:Name="CmbGenre" Width="240">
+                    <ComboBoxItem Content="проза"/>
+                    <ComboBoxItem Content="поэзия"/>
+                    <ComboBoxItem Content="другое"/>
+                </ComboBox>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,4">
+                <TextBlock Text="Цена:" Width="130" VerticalAlignment="Center"/>
+                <TextBox x:Name="TxtPrice" Width="240"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,4">
+                <TextBlock Text="Вес (kg):" Width="130" VerticalAlignment="Center"/>
+                <TextBox x:Name="TxtWeight" Width="240"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,4">
+                <TextBlock Text="Страниц:" Width="130" VerticalAlignment="Center"/>
+                <TextBox x:Name="TxtPages" Width="240"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,4">
+                <TextBlock Text="Год (YEAR):" Width="130" VerticalAlignment="Center"/>
+                <TextBox x:Name="TxtYear" Width="240"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,4">
+                <TextBlock Text="Код автора (1-5):" Width="130" VerticalAlignment="Center"/>
+                <TextBox x:Name="TxtAuthorId" Width="240"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,4">
+                <TextBlock Text="Количество:" Width="130" VerticalAlignment="Center"/>
+                <TextBox x:Name="TxtQuantity" Width="240" Text="100"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,12,0,0">
+                <Button x:Name="BtnAdd" Width="120" Click="BtnAdd_Click">Добавить</Button>
+                <TextBlock x:Name="TxtResult" Margin="12,6,0,0" VerticalAlignment="Center"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
